@@ -1,0 +1,578 @@
+[
+  {
+    "scope": "A",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": true,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": false,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": true,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": false,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": true,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": false,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": true,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": false,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": true,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": false,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": true,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": false,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": true,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": false,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": true,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": "A",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": false,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": true,
+    "expected": "Connected to U2.pin1",
+    "observed": "Connected to U2.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": false,
+    "expected": "Connected to U2.pin1",
+    "observed": "Connected to U2.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": true,
+    "expected": "Connected to U2.pin1",
+    "observed": "Connected to U2.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": false,
+    "expected": "Connected to U2.pin1",
+    "observed": "Connected to U2.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": true,
+    "expected": "Connected to U4.pin1",
+    "observed": "Connected to U4.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": false,
+    "expected": "Connected to U4.pin1",
+    "observed": "Connected to U4.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": true,
+    "expected": "Connected to U4.pin1",
+    "observed": "Connected to U4.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": false,
+    "expected": "Connected to U4.pin1",
+    "observed": "Connected to U4.pin1"
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "B",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": "C",
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": true,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": null,
+    "selectedSheet": "cpu",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": false,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": null,
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": true,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": null,
+    "selectedSheet": "cpu",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": false,
+    "expected": "Connected to U1.pin1",
+    "observed": "Connected to U1.pin1"
+  },
+  {
+    "scope": null,
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": true,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": true,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": null,
+    "selectedSheet": "sensor",
+    "duplicate": true,
+    "sameKey": false,
+    "reverse": false,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": null,
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": true,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": true,
+    "reverse": false,
+    "expected": null,
+    "observed": null
+  },
+  {
+    "scope": null,
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": true,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  },
+  {
+    "scope": null,
+    "selectedSheet": "sensor",
+    "duplicate": false,
+    "sameKey": false,
+    "reverse": false,
+    "expected": "Connected to U3.pin1",
+    "observed": "Connected to U3.pin1"
+  }
+]

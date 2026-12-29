@@ -1,0 +1,510 @@
+{
+  "baseline-desktop": {
+    "screens": [
+      {
+        "term": "AC_N",
+        "labels": [
+          {
+            "id": "schematic_net_label_0",
+            "text": "AC_N",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_1",
+            "text": "AC_N",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_2",
+            "text": "AC_N",
+            "clipped": 0
+          }
+        ]
+      },
+      {
+        "term": "AC_L_SWITCHED",
+        "labels": [
+          {
+            "id": "schematic_net_label_3",
+            "text": "AC_L_SWITCHED",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_4",
+            "text": "AC_L_SWITCHED",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_5",
+            "text": "AC_L_SWITCHED",
+            "clipped": 0
+          }
+        ]
+      }
+    ],
+    "selected": [
+      {
+        "destination": "schematic_net_label_3",
+        "box": {
+          "x": 572.802978515625,
+          "y": 330.89935302734375,
+          "width": 14.39404296875,
+          "height": 88.2012939453125
+        },
+        "centered": true,
+        "aim": {
+          "viewport": [
+            1160,
+            750
+          ],
+          "transform": "matrix(1.8, 0, 0, 1.8, -1217.25, -13.5007)",
+          "svg": {
+            "x": -1217.2459716796875,
+            "y": -13.500650405883789,
+            "width": 2088,
+            "height": 1350,
+            "top": -13.500650405883789,
+            "right": 870.7540283203125,
+            "bottom": 1336.4993495941162,
+            "left": -1217.2459716796875
+          }
+        }
+      },
+      {
+        "destination": "schematic_net_label_4",
+        "box": {
+          "x": 572.7988891601562,
+          "y": 330.8992919921875,
+          "width": 14.39410400390625,
+          "height": 88.2012939453125
+        },
+        "centered": true,
+        "aim": {
+          "viewport": [
+            1160,
+            750
+          ],
+          "transform": "matrix(1.8, 0, 0, 1.8, -1217.25, 152.84)",
+          "svg": {
+            "x": -1217.25,
+            "y": 152.8397216796875,
+            "width": 2088,
+            "height": 1350,
+            "top": 152.8397216796875,
+            "right": 870.75,
+            "bottom": 1502.8397216796875,
+            "left": -1217.25
+          }
+        }
+      },
+      {
+        "destination": "schematic_net_label_5",
+        "box": {
+          "x": 535.8993530273438,
+          "y": 367.8032531738281,
+          "width": 88.2012939453125,
+          "height": 14.39404296875
+        },
+        "centered": true,
+        "aim": {
+          "viewport": [
+            1160,
+            750
+          ],
+          "transform": "matrix(1.8, 0, 0, 1.8, 285.024, 180.838)",
+          "svg": {
+            "x": 285.0237121582031,
+            "y": 180.83819580078125,
+            "width": 2088,
+            "height": 1350,
+            "top": 180.83819580078125,
+            "right": 2373.023712158203,
+            "bottom": 1530.8381958007812,
+            "left": 285.0237121582031
+          }
+        }
+      }
+    ]
+  },
+  "schematic-viewer-desktop": {
+    "screens": [
+      {
+        "term": "AC_N",
+        "labels": [
+          {
+            "id": "schematic_net_label_0",
+            "text": "AC_N Connected to J1.pin2",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_1",
+            "text": "AC_N Connected to J2.pin2",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_2",
+            "text": "AC_N Connected to PS1.pin1",
+            "clipped": 0
+          }
+        ]
+      },
+      {
+        "term": "AC_L_SWITCHED",
+        "labels": [
+          {
+            "id": "schematic_net_label_3",
+            "text": "AC_L_SWITCHED Connected to K1.pin7",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_4",
+            "text": "AC_L_SWITCHED Connected to K1.pin8",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_5",
+            "text": "AC_L_SWITCHED Connected to J2.pin1",
+            "clipped": 0
+          }
+        ]
+      }
+    ],
+    "selected": [
+      {
+        "destination": "schematic_net_label_3",
+        "box": {
+          "x": 572.802978515625,
+          "y": 330.89935302734375,
+          "width": 14.39404296875,
+          "height": 88.2012939453125
+        },
+        "centered": true,
+        "aim": {
+          "viewport": [
+            1160,
+            750
+          ],
+          "transform": "matrix(1.8, 0, 0, 1.8, -1217.25, -13.5007)",
+          "svg": {
+            "x": -1217.2459716796875,
+            "y": -13.500650405883789,
+            "width": 2088,
+            "height": 1350,
+            "top": -13.500650405883789,
+            "right": 870.7540283203125,
+            "bottom": 1336.4993495941162,
+            "left": -1217.2459716796875
+          }
+        }
+      },
+      {
+        "destination": "schematic_net_label_4",
+        "box": {
+          "x": 572.7988891601562,
+          "y": 330.8992919921875,
+          "width": 14.39410400390625,
+          "height": 88.2012939453125
+        },
+        "centered": true,
+        "aim": {
+          "viewport": [
+            1160,
+            750
+          ],
+          "transform": "matrix(1.8, 0, 0, 1.8, -1217.25, 152.84)",
+          "svg": {
+            "x": -1217.25,
+            "y": 152.8397216796875,
+            "width": 2088,
+            "height": 1350,
+            "top": 152.8397216796875,
+            "right": 870.75,
+            "bottom": 1502.8397216796875,
+            "left": -1217.25
+          }
+        }
+      },
+      {
+        "destination": "schematic_net_label_5",
+        "box": {
+          "x": 535.8993530273438,
+          "y": 367.8032531738281,
+          "width": 88.2012939453125,
+          "height": 14.39404296875
+        },
+        "centered": true,
+        "aim": {
+          "viewport": [
+            1160,
+            750
+          ],
+          "transform": "matrix(1.8, 0, 0, 1.8, 285.024, 180.838)",
+          "svg": {
+            "x": 285.0237121582031,
+            "y": 180.83819580078125,
+            "width": 2088,
+            "height": 1350,
+            "top": 180.83819580078125,
+            "right": 2373.023712158203,
+            "bottom": 1530.8381958007812,
+            "left": 285.0237121582031
+          }
+        }
+      }
+    ]
+  },
+  "baseline-mobile": {
+    "screens": [
+      {
+        "term": "AC_N",
+        "labels": [
+          {
+            "id": "schematic_net_label_0",
+            "text": "AC_N",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_1",
+            "text": "AC_N",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_2",
+            "text": "AC_N",
+            "clipped": 0
+          }
+        ]
+      },
+      {
+        "term": "AC_L_SWITCHED",
+        "labels": [
+          {
+            "id": "schematic_net_label_3",
+            "text": "AC_L_SWITCHED",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_4",
+            "text": "AC_L_SWITCHED",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_5",
+            "text": "AC_L_SWITCHED",
+            "clipped": 0
+          }
+        ]
+      }
+    ],
+    "selected": [
+      {
+        "destination": "schematic_net_label_3",
+        "box": {
+          "x": 362.0318603515625,
+          "y": 325.982421875,
+          "width": 3.222686767578125,
+          "height": 19.74725341796875
+        },
+        "centered": false,
+        "aim": {
+          "viewport": [
+            390,
+            800
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "svg": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 800,
+            "top": 0,
+            "right": 390,
+            "bottom": 800,
+            "left": 0
+          }
+        }
+      },
+      {
+        "destination": "schematic_net_label_4",
+        "box": {
+          "x": 362.0318603515625,
+          "y": 288.7406921386719,
+          "width": 3.222686767578125,
+          "height": 19.747283935546875
+        },
+        "centered": false,
+        "aim": {
+          "viewport": [
+            390,
+            800
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "svg": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 800,
+            "top": 0,
+            "right": 390,
+            "bottom": 800,
+            "left": 0
+          }
+        }
+      },
+      {
+        "destination": "schematic_net_label_5",
+        "box": {
+          "x": 17.428478240966797,
+          "y": 290.7345275878906,
+          "width": 19.747264862060547,
+          "height": 3.22265625
+        },
+        "centered": false,
+        "aim": {
+          "viewport": [
+            390,
+            800
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "svg": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 800,
+            "top": 0,
+            "right": 390,
+            "bottom": 800,
+            "left": 0
+          }
+        }
+      }
+    ]
+  },
+  "schematic-viewer-mobile": {
+    "screens": [
+      {
+        "term": "AC_N",
+        "labels": [
+          {
+            "id": "schematic_net_label_0",
+            "text": "AC_N Connected to J1.pin2",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_1",
+            "text": "AC_N Connected to J2.pin2",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_2",
+            "text": "AC_N Connected to PS1.pin1",
+            "clipped": 0
+          }
+        ]
+      },
+      {
+        "term": "AC_L_SWITCHED",
+        "labels": [
+          {
+            "id": "schematic_net_label_3",
+            "text": "AC_L_SWITCHED Connected to K1.pin7",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_4",
+            "text": "AC_L_SWITCHED Connected to K1.pin8",
+            "clipped": 0
+          },
+          {
+            "id": "schematic_net_label_5",
+            "text": "AC_L_SWITCHED Connected to J2.pin1",
+            "clipped": 0
+          }
+        ]
+      }
+    ],
+    "selected": [
+      {
+        "destination": "schematic_net_label_3",
+        "box": {
+          "x": 362.0318603515625,
+          "y": 325.982421875,
+          "width": 3.222686767578125,
+          "height": 19.74725341796875
+        },
+        "centered": false,
+        "aim": {
+          "viewport": [
+            390,
+            800
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "svg": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 800,
+            "top": 0,
+            "right": 390,
+            "bottom": 800,
+            "left": 0
+          }
+        }
+      },
+      {
+        "destination": "schematic_net_label_4",
+        "box": {
+          "x": 362.0318603515625,
+          "y": 288.7406921386719,
+          "width": 3.222686767578125,
+          "height": 19.747283935546875
+        },
+        "centered": false,
+        "aim": {
+          "viewport": [
+            390,
+            800
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "svg": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 800,
+            "top": 0,
+            "right": 390,
+            "bottom": 800,
+            "left": 0
+          }
+        }
+      },
+      {
+        "destination": "schematic_net_label_5",
+        "box": {
+          "x": 17.428478240966797,
+          "y": 290.7345275878906,
+          "width": 19.747264862060547,
+          "height": 3.22265625
+        },
+        "centered": false,
+        "aim": {
+          "viewport": [
+            390,
+            800
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "svg": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 800,
+            "top": 0,
+            "right": 390,
+            "bottom": 800,
+            "left": 0
+          }
+        }
+      }
+    ]
+  }
+}

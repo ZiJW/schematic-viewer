@@ -1,0 +1,98 @@
+[
+  {
+    "fixture": "wifi-switch",
+    "labels": 68,
+    "unchanged": 58,
+    "updated": 10,
+    "edits": [
+      {
+        "id": "schematic_net_label_0",
+        "term": "AC_N",
+        "detail": "Connected to J1.pin2",
+        "nearestOptions": [
+          "Connected to J1.pin2",
+          "Connected to RV1.pin1"
+        ]
+      },
+      {
+        "id": "schematic_net_label_1",
+        "term": "AC_N",
+        "detail": "Connected to J2.pin2",
+        "nearestOptions": [
+          "Connected to J2.pin2"
+        ]
+      },
+      {
+        "id": "schematic_net_label_2",
+        "term": "AC_N",
+        "detail": "Connected to PS1.pin1",
+        "nearestOptions": [
+          "Connected to PS1.pin1"
+        ]
+      },
+      {
+        "id": "schematic_net_label_3",
+        "term": "AC_L_SWITCHED",
+        "detail": "Connected to K1.pin7",
+        "nearestOptions": [
+          "Connected to K1.pin7"
+        ]
+      },
+      {
+        "id": "schematic_net_label_4",
+        "term": "AC_L_SWITCHED",
+        "detail": "Connected to K1.pin8",
+        "nearestOptions": [
+          "Connected to K1.pin8"
+        ]
+      },
+      {
+        "id": "schematic_net_label_5",
+        "term": "AC_L_SWITCHED",
+        "detail": "Connected to J2.pin1",
+        "nearestOptions": [
+          "Connected to J2.pin1"
+        ]
+      },
+      {
+        "id": "schematic_net_label_6",
+        "term": "AC_L_FUSED",
+        "detail": "Connected to F1.pin2",
+        "nearestOptions": [
+          "Connected to F1.pin2"
+        ]
+      },
+      {
+        "id": "schematic_net_label_7",
+        "term": "AC_L_FUSED",
+        "detail": "Connected to K1.pin6",
+        "nearestOptions": [
+          "Connected to K1.pin6"
+        ]
+      },
+      {
+        "id": "schematic_net_label_8",
+        "term": "AC_L_FUSED",
+        "detail": "Connected to F2.pin1",
+        "nearestOptions": [
+          "Connected to F2.pin1"
+        ]
+      },
+      {
+        "id": "schematic_net_label_9",
+        "term": "PSU_AC_L",
+        "detail": "Connected to F2.pin2",
+        "nearestOptions": [
+          "Connected to F2.pin2"
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "am3352",
+    "labels": 162,
+    "unchanged": 162,
+    "updated": 0,
+    "edits": []
+  }
+]
